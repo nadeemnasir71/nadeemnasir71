@@ -25,7 +25,8 @@ Building Enterprise Solutions with Oracle Technologies
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=nadeemnasir71&label=Profile%20Views&color=0A66C2&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/nadeemnasir71?label=Followers&style=for-the-badge" />
-<img src="https://img.shields.io/github/stars/nadeemnasir7?label=Stars&style=for-the-badge" />
+<img src="https://img.shields.io/github/stars/nadeemnasir71?label=Stars&style=for-the-badge" />
+
 </p>
 
 ---
